@@ -7,7 +7,7 @@ This wiki is a place we lay out our roadmap of the project, show the current sta
 
 We are developing **Firedash**. It is an **Admin Panel for Firebase Apps**. Firedash helps manage Firebase App with an intuitive and easy-to-use interface.
 
-- [Read about it here](https://nikahmadz.github.io/Firedash/)
+- [Read about the project here](https://nikahmadz.github.io/Firedash/)
 - [**View Current Status of the project**](https://github.com/nikahmadz/Firedash/wiki/project-status)
 
 ---
