@@ -1,11 +1,18 @@
-# Current project status
+# Current Firedash Project Status
 
 ## Work in progress
 
-- git hub docs
-- introductory page
-- demo apps
+We are working on the following tasks:
+
+- Creating git hub docs
+- Writing the introductory pages
+- Coding demo apps
 
 ## Latest release
 
--- coming soon --
+See what's new: -- coming soon --
+
+## Previous release
+
+- none yet
+
