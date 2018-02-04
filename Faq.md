@@ -1,4 +1,4 @@
-# Frequently Asked Question on Firedash
+# Frequently Asked Question on 🔥 Firedash
 
 - [What is Firedash?](#what-is-firedash)
 
