@@ -9,4 +9,7 @@
 
 ---
 
-- [Create new page](https://github.com/nikahmadz/Firedash/wiki/_new)
+- [+ Create new page](https://github.com/nikahmadz/Firedash/wiki/_new)
+
+---
+  
