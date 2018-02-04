@@ -1,4 +1,4 @@
-# 🔥 > 📖
+# 🔥 > 📖 **wiki**
 
 # Welcome to the Firedash wiki!
 
