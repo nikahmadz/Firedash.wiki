@@ -1,7 +1,7 @@
 # Topics
 
 - [About Firedash](https://nikahmadz.github.io/Firedash/)
-- [Wiki](https://github.com/nikahmadz/Firedash/wiki)
+- [Firedash Wiki](https://github.com/nikahmadz/Firedash/wiki)
 - [Current Status](https://github.com/nikahmadz/Firedash/wiki/current-status)
 - [Project Roadmap](https://github.com/nikahmadz/Firedash/wiki/project-roadmap)
 - [Getting Started](https://github.com/nikahmadz/Firedash/wiki/getting-started)
