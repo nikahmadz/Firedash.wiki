@@ -1,6 +1,4 @@
-# 🔥 **Firedash** > 📖 **wiki**
-
-# Welcome to the Firedash wiki!
+# Welcome to: 🔥 Firedash > 📖 wiki
 
 Wiki is a place to lay out the roadmap of the project, show the current status, and document software better, together.
 
