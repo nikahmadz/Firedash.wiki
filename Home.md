@@ -1,4 +1,4 @@
-# 📖 
+# 🔥 > 📖 = 😃 happy!
 
 # Welcome to the Firedash wiki!
 
