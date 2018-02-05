@@ -1,6 +1,6 @@
 # Firedash Project Status
 
-## Work in progress
+## Current work in progress
 
 We are working on the following tasks:
 
