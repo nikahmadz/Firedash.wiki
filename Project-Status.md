@@ -1,4 +1,4 @@
-# Firedash Project Status
+# 🔥 Firedash Project Status
 
 ## Current work in progress
 
