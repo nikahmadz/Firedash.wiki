@@ -2,8 +2,6 @@
 
 ## Current work in progress
 
-We are working on the following tasks:
-
 - Creating git hub docs
 - Writing the introductory pages
 - Coding demo apps
