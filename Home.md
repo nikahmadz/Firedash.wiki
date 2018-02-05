@@ -12,4 +12,4 @@ We are developing **Firedash**. It is an **Admin Panel for Firebase Apps**. Fire
 - [Read about Firedash here](https://nikahmadz.github.io/Firedash/)
 - [**View current status of the project**](https://github.com/nikahmadz/Firedash/wiki/Project-Status)
 
----
+
