@@ -1,7 +1,7 @@
 # Topics
 
-- ➡️ [What is Firedash?](https://nikahmadz.github.io/Firedash/)
-- ➡️ [Firedash Development](https://github.com/nikahmadz/Firedash/)
+- ℹ️ [What is Firedash?](https://nikahmadz.github.io/Firedash/)
+- ℹ️ [Firedash Development](https://github.com/nikahmadz/Firedash/)
 - [Firedash Wiki](https://github.com/nikahmadz/Firedash/wiki)
 - [Project Status](https://github.com/nikahmadz/Firedash/wiki/Project-Status)
 - [Project Roadmap](https://github.com/nikahmadz/Firedash/wiki/Project-Roadmap)
