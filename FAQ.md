@@ -1,6 +1,7 @@
 # 🔥 Frequently Asked Question on Firedash
 
 - [What is Firedash?](#what-is-firedash)
+- [What is Firebase Application?](#what-is-firebase-application)
 
 ## What is Firedash?
 Firedash is an **instant web application** that serve as an **Admin Panel for Firebase Applications**. Firedash features an intuitive and easy-to-use tools to manage Firebase Applications from a browser.
