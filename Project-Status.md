@@ -6,7 +6,7 @@
 - Writing the introductory pages
 - Coding demo apps
 
-## Latest release
+## ⭐️ Latest release
 
 See what's new: -- coming soon --
 
