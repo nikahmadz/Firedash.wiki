@@ -1,4 +1,3 @@
 # 🔥 Firebase Roadmap
 
-## Current status
-**🏗 This project is currently being developed.**
+##### ✍️ This page is not ready
