@@ -6,6 +6,8 @@
 - [Project Status](https://github.com/nikahmadz/Firedash/wiki/Project-Status)
 - [Project Roadmap](https://github.com/nikahmadz/Firedash/wiki/Project-Roadmap)
 - [Contribution Guidelines](https://github.com/nikahmadz/Firedash/wiki/Contribution-Guidelines)
+- [FAQ](https://github.com/nikahmadz/Firedash/wiki/FAQ)
+
 ---
 
 - [**+ Create new page**](https://github.com/nikahmadz/Firedash/wiki/_new)
